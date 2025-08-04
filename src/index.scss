@@ -1,0 +1,36 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: 'Poppins', sans-serif;
+	user-select: none;
+}
+a {
+	text-decoration: none;
+	cursor: pointer;
+}
+button,
+input {
+	border: none;
+	outline: none;
+	cursor: pointer;
+}
+.container {
+	width: 90%;
+	margin: 0 auto;
+}
+
+input[type='number']::-webkit-outer-spin-button,
+input[type='number']::-webkit-inner-spin-button {
+	-webkit-appearance: none;
+	margin: 0;
+}
+
+.App {
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+	footer {
+		margin-top: auto;
+	}
+}
